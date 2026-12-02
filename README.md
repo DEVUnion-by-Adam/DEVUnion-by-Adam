@@ -1,55 +1,92 @@
-# DEVUnion
+<!-- DEVUnion | United by code. Built together. -->
 
 <p align="center">
-  <strong>United by code. Built together.</strong>
-  <br />
-  An independent initiative for web development, digital solutions, and open collaboration.
+  <img src="assets/devunion-hero.svg" alt="DEVUnion — United by code. Built together." width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/DEVUnion-by-Adam"><img src="https://img.shields.io/badge/GitHub-DEVUnion--by--Adam-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Focus-Web%20Development-315fe8?style=for-the-badge" alt="Web Development" />
+  <img src="https://img.shields.io/badge/Approach-Open%20Collaboration-6d55c7?style=for-the-badge" alt="Open Collaboration" />
+</p>
+
+<h3 align="center">An independent initiative for modern web development, digital solutions, and open collaboration.</h3>
+
+<p align="center">
+  We build useful digital experiences through professional development and a community that shares ideas, knowledge, and projects.
 </p>
 
 ---
 
-## What is DEVUnion?
+## Two sides. One shared vision.
 
-**DEVUnion** brings professional development and an open developer community together.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/devunion-services.svg" alt="Abstract illustration of web development" width="100%" />
+      <h3>DEVUnion Services</h3>
+      Professional web development for businesses, organizations, and individuals.
+      <ul>
+        <li>Modern, responsive websites</li>
+        <li>Custom digital solutions</li>
+        <li>Thoughtful design and implementation</li>
+        <li>Support from first idea to launch</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/devunion-community.svg" alt="Connected nodes representing collaboration" width="100%" />
+      <h3>DEVUnion Open Community</h3>
+      A place for developers, creators, learners, and curious minds to build together.
+      <ul>
+        <li>Open-source projects and resources</li>
+        <li>Community-driven collaboration</li>
+        <li>Shared tools, knowledge, and experience</li>
+        <li>Learning by making and contributing</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-We believe the web gets better when people build, share knowledge, and create useful things together. That's why DEVUnion has two connected parts:
+## What drives us
 
-## DEVUnion Services
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 / Open by default</strong><br />
+      Share ideas and make useful work accessible.
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 / Built together</strong><br />
+      Better things happen when people collaborate.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 / Always learning</strong><br />
+      Curiosity, experimentation, and progress matter.
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 / Purposeful work</strong><br />
+      Build digital experiences that solve real problems.
+    </td>
+  </tr>
+</table>
 
-Professional web development for businesses, organizations, and individuals.
+## Explore and contribute
 
-- Modern, responsive websites
-- Individual web solutions
-- Thoughtful design and development
-- Reliable support throughout a project
+Have an idea, want to collaborate, or just curious about what we're building?
 
-## DEVUnion Open Community
+- Browse our [public repositories](https://github.com/orgs/DEVUnion-by-Adam/repositories).
+- Follow projects and join discussions.
+- Open an issue with feedback or a suggestion.
+- Contribute code, documentation, or ideas.
 
-A welcoming space for developers, creators, learners, and curious minds.
-
-- Open-source projects and public resources
-- Collaboration on community-driven ideas
-- Sharing knowledge, tools, and experience
-- Learning, contributing, and building together
-
-Whether you're an experienced developer, just getting started, looking for a solution, or interested in contributing, there's room to get involved.
-
-## Our principles
-
-- **Open by default** — Share ideas and make useful work accessible.
-- **Built together** — Good things happen when people collaborate.
-- **Learn and improve** — Curiosity and progress matter more than perfection.
-- **Build with purpose** — Create digital experiences that are useful, thoughtful, and made to last.
-
-## Get involved
-
-Explore our repositories, follow the projects, open an issue, or contribute to something that interests you. Contributions and constructive ideas are welcome.
-
-For professional web development enquiries, get in touch with **DEVUnion Services**.
+For professional web development enquiries, connect with **DEVUnion Services**.
 
 ---
 
 <p align="center">
   <strong>DEVUnion</strong><br />
-  United by code. Built together.
+  <em>United by code. Built together.</em><br /><br />
+  <sub>Independent. Collaborative. Built with purpose.</sub>
 </p>
