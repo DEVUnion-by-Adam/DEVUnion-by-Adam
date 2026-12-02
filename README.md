@@ -47,6 +47,12 @@
   </tr>
 </table>
 
+## Selected demo
+
+**[Marta's Blumenladen](https://devunion.pntr.dev)** is a fictional customer demo by DEVUnion Services. It demonstrates a responsive, individually branded website for a local business, including the DEVUnion attribution banner. [View the source repository](https://github.com/DEVUnion-by-Adam/devunion).
+
+---
+
 ## What drives us
 
 <table>
