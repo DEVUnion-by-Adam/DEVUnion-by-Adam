@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">DEVUnion — United by code. Built together.</title>
+<desc id="desc">Animated abstract network of connected nodes behind the DEVUnion identity.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf2ff"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bb6df" stroke-opacity=".22" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+  .float{animation:float 7s ease-in-out infinite}
+  .float2{animation:float 9s ease-in-out -2s infinite}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3s ease-in-out infinite}
+  .dash{stroke-dasharray:8 12;animation:dash 18s linear infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+  @keyframes pulse{0%,100%{opacity:.55;transform:scale(.88)}50%{opacity:1;transform:scale(1.12)}}
+  @keyframes dash{to{stroke-dashoffset:-240}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+<circle cx="1000" cy="210" r="180" fill="#c7d9ff" opacity=".22"/>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".55">
+  <path class="dash" d="M760 80L920 150 1080 95M760 80L820 270 1000 340 1080 95M820 270L1080 95M920 150L1000 340"/>
+  <path class="dash" d="M740 350L820 270 920 150" opacity=".55"/>
+</g>
+<g filter="url(#glow)">
+  <circle class="pulse" cx="760" cy="80" r="7" fill="#2563eb"/>
+  <circle class="pulse" cx="920" cy="150" r="9" fill="#7c3aed" style="animation-delay:.7s"/>
+  <circle class="pulse" cx="1080" cy="95" r="6" fill="#2563eb" style="animation-delay:1.2s"/>
+  <circle class="pulse" cx="820" cy="270" r="8" fill="#7c3aed" style="animation-delay:.4s"/>
+  <circle class="pulse" cx="1000" cy="340" r="7" fill="#2563eb" style="animation-delay:1s"/>
+</g>
+<g class="float">
+  <rect x="830" y="115" width="210" height="142" rx="16" fill="#fff" stroke="#d7e3f7" stroke-width="2"/>
+  <rect x="850" y="137" width="72" height="7" rx="3.5" fill="#2563eb" opacity=".8"/>
+  <rect x="850" y="158" width="145" height="6" rx="3" fill="#c5d4eb"/>
+  <rect x="850" y="176" width="116" height="6" rx="3" fill="#c5d4eb"/>
+  <rect x="850" y="207" width="58" height="24" rx="7" fill="url(#accent)"/>
+  <circle cx="1010" cy="149" r="12" fill="#e7edff"/>
+  <path d="M1005 149l4 4 7-9" fill="none" stroke="#4f46e5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="float2">
+  <rect x="700" y="285" width="160" height="70" rx="14" fill="#fff" stroke="#d7e3f7" stroke-width="2"/>
+  <circle cx="725" cy="320" r="9" fill="#2563eb" opacity=".9"/>
+  <rect x="744" y="311" width="92" height="6" rx="3" fill="#a9bddc"/>
+  <rect x="744" y="326" width="66" height="6" rx="3" fill="#d0dced"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="78" y="142" font-size="18" font-weight="700" letter-spacing="5" fill="#315b9d">INDEPENDENT DEVELOPMENT INITIATIVE</text>
+  <text x="74" y="225" font-size="76" font-weight="800" letter-spacing="-4" fill="#101828">DEV<tspan fill="#315fe8">Union</tspan></text>
+  <text x="80" y="275" font-size="25" font-weight="600" fill="#334155">United by code. Built together.</text>
+  <text x="80" y="322" font-size="17" fill="#64748b">Web development · Digital solutions · Open collaboration</text>
+  <rect x="80" y="350" width="118" height="4" rx="2" fill="url(#accent)"/>
+</g>
+</svg>
