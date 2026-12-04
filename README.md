@@ -49,7 +49,7 @@
 
 ## Selected demo
 
-**[Marta's Blumenladen](https://devunion.pntr.dev)** is a fictional customer demo by DEVUnion Services. It demonstrates a responsive, individually branded website for a local business, including the DEVUnion attribution banner. [View the source repository](https://github.com/DEVUnion-by-Adam/devunion).
+**[MORGENKRUST — Brot mit Zeit](https://github.com/DEVUnion-by-Adam/official-demo-website)** is a fictional bakery website by DEVUnion Services, set in Stuttgart. It demonstrates an individually branded, responsive business website with product presentation, brand story, and DEVUnion attribution. The business, contact details, and prices are fictional demo data.
 
 ---
 
